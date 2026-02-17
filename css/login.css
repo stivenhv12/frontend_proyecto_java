@@ -1,0 +1,126 @@
+/* RESET */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* FONDO GENERAL */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1e3a8a, #2563eb, #3b82f6);
+    background-size: 200% 200%;
+    animation: gradientMove 8s ease infinite;
+}
+
+/* ANIMACIÓN SUAVE DEL FONDO */
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* TARJETA LOGIN */
+.login-container {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(8px);
+    padding: 45px 40px;
+    border-radius: 16px;
+    width: 360px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    animation: fadeIn 0.6s ease;
+}
+
+/* ANIMACIÓN ENTRADA */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* TITULO */
+.login-container h2 {
+    margin-bottom: 30px;
+    color: #0f172a;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* INPUTS */
+input, select {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    font-size: 14px;
+    background-color: #f8fafc;
+    transition: all 0.25s ease;
+}
+
+/* EFECTO FOCUS */
+input:focus, select:focus {
+    border-color: #2563eb;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+    outline: none;
+}
+
+/* BOTÓN */
+button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.3);
+}
+
+/* HOVER BOTÓN */
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px rgba(37, 99, 235, 0.4);
+}
+
+/* TEXTO LINKS */
+a {
+    text-decoration: none;
+    color: #2563eb;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+a:hover {
+    color: #1e40af;
+}
+
+/* MENSAJES ERROR */
+#error,
+#mensaje {
+    margin-top: 12px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+#error {
+    color: #dc2626;
+}
+
+#mensaje {
+    color: #16a34a;
+}

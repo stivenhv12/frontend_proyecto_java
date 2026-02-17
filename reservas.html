@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Crear Reserva</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+<header>
+    <h2>RentalTools</h2>
+    <button class="btn-danger" onclick="logout()">Cerrar sesión</button>
+</header>
+
+<div class="container">
+
+    <h2>Crear Reserva</h2>
+
+    <!-- 🔥 Aquí mostramos la herramienta seleccionada -->
+    <div id="herramientaInfo"></div>
+
+    <br>
+
+    <label>Fecha Inicio:</label>
+    <input type="date" id="fechaInicio" required>
+
+    <br><br>
+
+    <label>Fecha Fin:</label>
+    <input type="date" id="fechaFin" required>
+
+    <br><br>
+
+    <button onclick="crearReserva()">Confirmar Reserva</button>
+
+    <br><br>
+    <a href="herramientas.html">⬅ Volver</a>
+
+</div>
+
+<script src="js/auth.js"></script>
+<script src="js/reservas.js"></script>
+
+</body>
+</html>
+
